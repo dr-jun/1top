@@ -6,7 +6,7 @@ use std::sync::{Arc, Mutex, OnceLock};
 use std::time::{Duration, SystemTime, UNIX_EPOCH};
 
 pub const FEED: &str = "https://1top.si/release.json";
-pub const RELEASES: &str = "https://github.com/awesomezun/1top/releases/tag/v";
+pub const RELEASES: &str = "https://github.com/dr-jun/1top/releases/tag/v";
 
 fn version_re() -> &'static Regex {
     static RE: OnceLock<Regex> = OnceLock::new();
@@ -126,5 +126,9 @@ mod tests {
         .unwrap();
         assert_eq!(info["available"], true);
         assert_eq!(info["status"], "verified");
+        assert_eq!(
+            info["release_url"],
+            "https://github.com/dr-jun/1top/releases/tag/v5.1.0"
+        );
     }
 }

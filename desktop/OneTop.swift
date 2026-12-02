@@ -84,7 +84,7 @@ final class OneTopApp: NSObject, NSApplicationDelegate, NSWindowDelegate, NSPopo
                 alert.messageText = value?["available"] as? Bool == true ? "\(t("새 버전")) \(version ?? "")" : t("1top 업데이트")
                 alert.informativeText = version == nil ? t("업데이트 정보를 확인할 수 없습니다.") : "\(t("설치 버전")): \(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "") · \(t("배포 버전")): \(version!). \(t("미리보기 설치본은 자동 교체하지 않습니다."))"
                 alert.addButton(withTitle: t("배포 페이지 열기")); alert.addButton(withTitle: t("닫기"))
-                if alert.runModal() == .alertFirstButtonReturn { NSWorkspace.shared.open(URL(string: "https://github.com/awesomezun/1top/releases")!) }
+                if alert.runModal() == .alertFirstButtonReturn { NSWorkspace.shared.open(URL(string: "https://github.com/dr-jun/1top/releases")!) }
             }
         }.resume()
     }

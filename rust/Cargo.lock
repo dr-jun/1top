@@ -1008,7 +1008,7 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "onetop-agent"
-version = "5.1.1"
+version = "5.1.2"
 dependencies = [
  "axum",
  "base64 0.22.1",
@@ -1031,7 +1031,7 @@ dependencies = [
 
 [[package]]
 name = "onetop-core"
-version = "5.1.1"
+version = "5.1.2"
 dependencies = [
  "base64 0.22.1",
  "chrono",
@@ -1060,7 +1060,7 @@ dependencies = [
 
 [[package]]
 name = "onetop-py"
-version = "5.1.1"
+version = "5.1.2"
 dependencies = [
  "onetop-core",
  "pyo3",

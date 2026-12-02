@@ -30,4 +30,4 @@ pub mod updates;
 pub mod usage;
 pub mod weekly_usage;
 
-pub const APP_VERSION: &str = "5.1.1";
+pub const APP_VERSION: &str = "5.1.2";

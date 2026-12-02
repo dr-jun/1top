@@ -3,11 +3,11 @@
   "status": "preview",
   "signed": false,
   "notarized": false,
-  "releases": "https://github.com/awesomezun/1top/releases/tag/v5.1.1",
+  "releases": "https://github.com/dr-jun/1top/releases/tag/v5.1.1",
   "platforms": {
     "macos": {
       "architecture": "arm64",
-      "url": "https://github.com/awesomezun/1top/releases/download/v5.1.1/1top-5.1.1-macos-arm64.dmg",
+      "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-macos-arm64.dmg",
       "version": "5.1.1",
       "status": "preview",
       "signed": false,
@@ -25,7 +25,7 @@
       "store_certified": false,
       "legacy_preview": {
         "architecture": "x64",
-        "url": "https://github.com/awesomezun/1top/releases/download/v5.1.1/1top-5.1.1-windows-x64-setup.exe",
+        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-windows-x64-setup.exe",
         "sha256": "4414c89a756e0b820db97856bbd678b6a351de77bee0e9fd41ed87189827b61c",
         "version": "5.1.1",
         "signed": false,
@@ -34,7 +34,7 @@
       "version": "5.1.1",
       "test_msix": {
         "version": "5.1.1.0",
-        "url": "https://github.com/awesomezun/1top/releases/download/v5.1.1/1top-5.1.1.0-windows-x64-test.msix",
+        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1.0-windows-x64-test.msix",
         "sha256": "7259bb2c3f525112ccf0fb78183500bb9f96a0d41d0e413e6957139e5e728e8c",
         "status": "test-only",
         "store_certified": false
@@ -44,11 +44,11 @@
       "status": "preview",
       "version": "4.13.0",
       "signed": true,
-      "url": "https://github.com/awesomezun/1top/releases/download/v4.13.0/1top-4.13.0-android.apk",
+      "url": "https://github.com/dr-jun/1top/releases/download/v4.13.0/1top-4.13.0-android.apk",
       "sha256": "78afa4a062c1176a6f845ba62eed108d6b3c2905fb51b71ea224a92992e7a86c",
       "version_code": 33,
       "bundle": {
-        "url": "https://github.com/awesomezun/1top/releases/download/v4.13.0/1top-4.13.0-android.aab",
+        "url": "https://github.com/dr-jun/1top/releases/download/v4.13.0/1top-4.13.0-android.aab",
         "sha256": "6bed7c05afc892b4ab17f1e47bbe698c166284c372dc99f0aa85f9507e614a67"
       }
     },
@@ -59,7 +59,7 @@
       "development": {
         "status": "registered-device-only",
         "bundle_id": "si.onetop.mobile.dev",
-        "url": "https://github.com/awesomezun/1top/releases/download/v4.13.0/1top-4.13.0-ios-development.ipa",
+        "url": "https://github.com/dr-jun/1top/releases/download/v4.13.0/1top-4.13.0-ios-development.ipa",
         "sha256": "eab65fc52f5cc99e1f78a44f2f8323c7eee20518868d360f3872a99173c3be71"
       }
     }

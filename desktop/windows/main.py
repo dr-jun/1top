@@ -261,7 +261,7 @@ class Shell:
         if self.runtime.package_identity():
             os.startfile(self.runtime.STORE_UPDATES)
         else:
-            webbrowser.open('https://github.com/awesomezun/1top/releases')
+            webbrowser.open('https://github.com/dr-jun/1top/releases')
 
     def toggle_quick(self):
         if self.quick_visible:

@@ -13,7 +13,7 @@ import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} f
 import config from '../firebase-config.json';
 const auth=getAuth(initializeApp(config)),provider=new GoogleAuthProvider();
 let API=selectedRelay();
-const REPO='https://github.com/awesomezun/1top';
+const REPO='https://github.com/dr-jun/1top';
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let lang=localStorage.getItem('1top-language')||(navigator.language.startsWith('ko')?'ko':navigator.language.startsWith('zh')?'zh':'en');
 let user=null,authReady=false,pairInfo=null,autoPair=false,pairControl=true,route=(location.pathname.replace(/\/+$/,'')||'/');

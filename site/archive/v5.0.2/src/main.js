@@ -14,7 +14,7 @@ import config from '../firebase-config.json';
 import {demoDevices} from './demo.js';
 const auth=getAuth(initializeApp(config)),provider=new GoogleAuthProvider();
 let API=selectedRelay();
-const REPO='https://github.com/awesomezun/1top';
+const REPO='https://github.com/dr-jun/1top';
 const $=id=>document.getElementById(id),esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const num=n=>n==null?'—':n>=1e9?(n/1e9).toFixed(2)+'B':n>=1e6?(n/1e6).toFixed(2)+'M':n>=1e3?(n/1e3).toFixed(1)+'k':Math.round(n).toLocaleString();
 const sum=v=>v?v.reduce((a,b)=>a+b,0):null,bytes=n=>n==null?'—':n>=2**30?(n/2**30).toFixed(1)+' GB':Math.round(n/2**20)+' MB';

@@ -1,2 +1,2 @@
-__version__ = "5.1.1"
-__build__ = 36
+__version__ = "5.1.2"
+__build__ = 37

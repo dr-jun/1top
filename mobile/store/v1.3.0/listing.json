@@ -5,7 +5,7 @@
   "category": "PRODUCTIVITY",
   "price": "free download",
   "privacy_url": "https://1top.si/privacy",
-  "support_url": "https://github.com/awesomezun/1top/issues",
+  "support_url": "https://github.com/dr-jun/1top/issues",
   "en-US": {
     "short_description": "Your AI sessions, token usage, and connected computers in one dashboard.",
     "description": "See the AI work running on your connected computers. View sessions by app, tool and model; inspect token usage over 10 minutes to 24 hours; check reported subscription limits; and use available session controls. Small areas of the usage map open into readable details.\n\nInstall the 1top companion on each computer you want to monitor. Local desktop monitoring is free. Remote connections use an approved managed account or your own Cloudflare relay. The mobile app does not run AI models or include AI credits.\n\nRaw conversations and API keys are excluded from remote summaries. Reported usage depends on the source tool; missing information is shown as unknown rather than zero. An illustrative demo is available without signing in."

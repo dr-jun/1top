@@ -8,7 +8,7 @@ from . import __version__
 from .bridge import SSL,NoRedirect
 
 FEED='https://1top.si/release.json'
-RELEASES='https://github.com/awesomezun/1top/releases/tag/v'
+RELEASES='https://github.com/dr-jun/1top/releases/tag/v'
 
 def release_info(value,current=__version__):
     version=value.get('version','')
