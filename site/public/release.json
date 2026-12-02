@@ -1,19 +1,19 @@
 {
-  "version": "5.1.1",
+  "version": "5.1.2",
   "status": "preview",
   "signed": false,
   "notarized": false,
-  "releases": "https://github.com/dr-jun/1top/releases/tag/v5.1.1",
+  "releases": "https://github.com/dr-jun/1top/releases/tag/v5.1.2",
   "platforms": {
     "macos": {
       "architecture": "arm64",
-      "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-macos-arm64.dmg",
-      "version": "5.1.1",
+      "url": "https://github.com/dr-jun/1top/releases/download/v5.1.2/1top-5.1.2-macos-arm64.dmg",
+      "version": "5.1.2",
       "status": "preview",
       "signed": false,
       "notarized": false,
-      "sha256": "ed8448ee7f5c74c696716a74cab1ec6b8d266f35828f319f1f77ff2f5d4c3b6a",
-      "build": 36
+      "sha256": "b9cb131e3fdf31c0eae5043223ae3466bd4754b412c708d766e293d34622f3cc",
+      "build": 37
     },
     "windows": {
       "architecture": "x64",
@@ -25,17 +25,17 @@
       "store_certified": false,
       "legacy_preview": {
         "architecture": "x64",
-        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-windows-x64-setup.exe",
-        "sha256": "4414c89a756e0b820db97856bbd678b6a351de77bee0e9fd41ed87189827b61c",
-        "version": "5.1.1",
+        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.2/1top-5.1.2-windows-x64-setup.exe",
+        "sha256": "3306faf5eba2ac34d80813f313b3baf13d0e9f75b56a1694fd7c44ae2b5c551b",
+        "version": "5.1.2",
         "signed": false,
         "status": "preview"
       },
-      "version": "5.1.1",
+      "version": "5.1.2",
       "test_msix": {
-        "version": "5.1.1.0",
-        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1.0-windows-x64-test.msix",
-        "sha256": "7259bb2c3f525112ccf0fb78183500bb9f96a0d41d0e413e6957139e5e728e8c",
+        "version": "5.1.2.0",
+        "url": "https://github.com/dr-jun/1top/releases/download/v5.1.2/1top-5.1.2.0-windows-x64-test.msix",
+        "sha256": "1387dda399411556606cbe01c776d6ff5d1dfd51ff02faea044e893b40d3f5ca",
         "status": "test-only",
         "store_certified": false
       }

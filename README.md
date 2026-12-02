@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/dr-jun/1top/releases/tag/v5.1.1"><img alt="Release 5.1.1" src="https://img.shields.io/badge/release-5.1.1_preview-9dff3c?style=flat-square&labelColor=15181c"></a>
+  <a href="https://github.com/dr-jun/1top/releases/tag/v5.1.2"><img alt="Release 5.1.2" src="https://img.shields.io/badge/release-5.1.2_preview-9dff3c?style=flat-square&labelColor=15181c"></a>
   <img alt="macOS, Windows, iPhone and Android" src="https://img.shields.io/badge/macOS_·_Windows_·_iPhone_·_Android-6ccfa9?style=flat-square&labelColor=15181c">
   <img alt="Korean, English and Chinese" src="https://img.shields.io/badge/한국어_·_English_·_中文-9ab9ff?style=flat-square&labelColor=15181c">
   <a href="LICENSE"><img alt="AGPL-3.0 license" src="https://img.shields.io/badge/license-AGPL--3.0-e9b25c?style=flat-square&labelColor=15181c"></a>
@@ -38,15 +38,15 @@ See which AI is running on which computer, how fast it burns your weekly limit a
 
 | | Platform | Get it |
 | :---: | --- | --- |
-| <img src="https://cdn.simpleicons.org/apple/8e8e93" width="22" alt=""> | **macOS** · Apple Silicon, macOS 13+ | [**1top-5.1.1-macos-arm64.dmg**](https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-macos-arm64.dmg) |
-| <img src="assets/readme/v4.6.1/windows.svg" width="22" alt=""> | **Windows** · x64 | [**1top-5.1.1-windows-x64-setup.exe**](https://github.com/dr-jun/1top/releases/download/v5.1.1/1top-5.1.1-windows-x64-setup.exe) |
+| <img src="https://cdn.simpleicons.org/apple/8e8e93" width="22" alt=""> | **macOS** · Apple Silicon, macOS 13+ | [**1top-5.1.2-macos-arm64.dmg**](https://github.com/dr-jun/1top/releases/download/v5.1.2/1top-5.1.2-macos-arm64.dmg) |
+| <img src="assets/readme/v4.6.1/windows.svg" width="22" alt=""> | **Windows** · x64 | [**1top-5.1.2-windows-x64-setup.exe**](https://github.com/dr-jun/1top/releases/download/v5.1.2/1top-5.1.2-windows-x64-setup.exe) |
 | <img src="https://cdn.simpleicons.org/android/3DDC84" width="22" alt=""> | **Android** 7+ | [**1top-4.13.0-android.apk**](https://github.com/dr-jun/1top/releases/download/v4.13.0/1top-4.13.0-android.apk) · Google Play coming soon |
 | <img src="https://cdn.simpleicons.org/apple/8e8e93" width="22" alt=""> | **iPhone** | App Store coming soon |
 | 🌐 | **Browser** | [1top.si/app](https://1top.si/app?demo=1) — the demo needs no install |
 
-5.1.1 is a preview. The files, `SHA256SUMS` and `build-info.json` are in the [release](https://github.com/dr-jun/1top/releases/tag/v5.1.1). The Mac app is not notarized yet and the Windows installer is not code-signed yet, so macOS and Windows may ask you to confirm the first launch.
+5.1.2 is a preview. The files, `SHA256SUMS` and `build-info.json` are in the [release](https://github.com/dr-jun/1top/releases/tag/v5.1.2). The Mac app is not notarized yet and the Windows installer is not code-signed yet, so macOS and Windows may ask you to confirm the first launch.
 
-**New in 5.1.1:** macOS now runs a standalone pure-Rust collector (`onetop-agent`), cutting the app bundle and memory footprint while speeding up collection; recent 24-hour idle Codex and Claude sessions stay visible under Not working across default, OpenBot, Orca, managed and remembered process folders with deduplication; `agy` usage probes no longer trigger unexpected browser OAuth windows; subscription account enrollment adds Google Antigravity, Gemini CLI, Devin and GLM alongside Claude Code and Codex; and historical Claude OAuth burn-rate calibration is restored with full English and Chinese translations.
+**New in 5.1.2:** updates all GitHub repository, release, download and update-check links across the macOS/Windows desktop apps, collector, web dashboard and site feed to `github.com/dr-jun/1top` (no other functional changes from 5.1.1).
 
 ## What you can see
 
